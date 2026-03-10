@@ -6,11 +6,6 @@
 
 *iOS | Android | Flutter | HarmonyOS*
 
-<br>
-
-[![GitHub followers](https://img.shields.io/github/followers/xingjiahe?label=Follow&style=social)](https://github.com/xingjiahe)
-[![GitHub stars](https://img.shields.io/github/stars/xingjiahe?label=Stars&style=social)](https://github.com/xingjiahe)
-
 </div>
 
 ---
@@ -57,16 +52,6 @@ I'm a **Mobile Software Engineer** passionate about building beautiful and perfo
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=xingjiahe&show_icons=true&theme=default&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xingjiahe&layout=compact&theme=default&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
-
----
-
 ### 🚀 Featured Projects
 
 <table>
@@ -76,7 +61,6 @@ I'm a **Mobile Software Engineer** passionate about building beautiful and perfo
 <p>A lightweight, high-performance Objective-C logging library for iOS</p>
 <p>
 <img src="https://img.shields.io/badge/Language-Objective--C-3A95E3?style=flat-square" />
-<img src="https://img.shields.io/github/stars/xingjiahe/JKLoger?style=social" />
 </p>
 </td>
 <td width="50%">
@@ -84,7 +68,6 @@ I'm a **Mobile Software Engineer** passionate about building beautiful and perfo
 <p>How to implement a SAFE Objective-C Singleton pattern</p>
 <p>
 <img src="https://img.shields.io/badge/Language-Objective--C-3A95E3?style=flat-square" />
-<img src="https://img.shields.io/github/stars/xingjiahe/objc-singleton?style=social" />
 </p>
 </td>
 </tr>
@@ -104,8 +87,6 @@ I'm a **Mobile Software Engineer** passionate about building beautiful and perfo
 
 <div align="center">
 
-**Thanks for visiting! ⭐ Star my repos if you find them useful!**
-
-<img src="https://komarev.com/ghpvc/?username=xingjiahe&color=blue&style=flat-square" alt="Profile Views" />
+**Thanks for visiting! 👋**
 
 </div>
